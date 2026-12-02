@@ -1,0 +1,5 @@
+# Fichiers régénérés par le script
+anim/
+*.vtu
+*.gif
+__pycache__/
